@@ -1,10 +1,10 @@
-# 📰 Fake News Detection Chatbot
+# Fake News Detection Chatbot
 
 A simple AI-powered chatbot that detects whether a news article is **Real or Fake** using Machine Learning.
 
 ---
 
-## 🚀 Features
+## Features
 
 *  Fake vs Real News Prediction
 *  Confidence Score
@@ -15,7 +15,7 @@ A simple AI-powered chatbot that detects whether a news article is **Real or Fak
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Frontend:** HTML, CSS, JavaScript
 * **Backend:** Python (Flask)
